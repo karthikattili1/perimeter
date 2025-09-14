@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    var choice = prompt("Welcome to peremeter calculator. Select \n1 circle \n2 square \n3 rectangle \n4 triangle");
+    if (choice == '1') {
+        var r = prompt('Enter the radius');
+        var result = 2*3.14*number(r);
+        alert('The area is ' + result); 
+    }
+    if (choice == '2') {
+        var s = prompt('Enter the side cm');
+        var result = 4*number(s);
+        alert('The area is ' + result);
+    }
+    if (choice == '3') {
+        var w = prompt('Enter the width');
+        var l = prompt('Enter the length');
+        var result = 2*(number(w)+number(l));
+        alert('The area is ' + result);
+    }
+    if (choice == '4') {
+            var s = prompt('Enter the side');
+            var b = prompt('Enter base');
+            var s2 = prompt('Enter the other side');
+            var result = number(s) + number(b) + number(s2);
+            alert('The area is ' + result);
+    }            
+  </script>  
+</body>
+</html>
